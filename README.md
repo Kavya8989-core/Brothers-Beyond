@@ -8,7 +8,7 @@ The game follows two brothers who are pulled into a mysterious world after a see
 
 ---
 
-📖 Story
+Story
 
 The story begins with two brothers.
 
