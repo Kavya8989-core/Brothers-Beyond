@@ -28,7 +28,7 @@ And eventually, the brothers will have to find their way back home.
 
 ---
 
-🎮 Gameplay
+ Gameplay
 
 Brothers Beyond is being designed around:
 
