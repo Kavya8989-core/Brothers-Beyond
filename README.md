@@ -1,4 +1,4 @@
-🕹️ Brothers Beyond
+ Brothers Beyond
 
 «A story-driven 2D adventure about brotherhood, sacrifice, and finding your way back home.»
 
